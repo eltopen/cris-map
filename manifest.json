@@ -1,0 +1,15 @@
+{
+  "name": "CRIS Map (experimental)",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "C.R.I.S. individual ancorado a um objeto da cena do Owlbear Rodeo.",
+  "icon": "https://eltopen.github.io/cris-map/icon.svg",
+  "background_url": "https://eltopen.github.io/cris-map/background.html",
+  "action": {
+    "title": "CRIS Map",
+    "icon": "https://eltopen.github.io/cris-map/icon.svg",
+    "popover": "https://eltopen.github.io/cris-map/index.html",
+    "width": 340,
+    "height": 430
+  }
+}
